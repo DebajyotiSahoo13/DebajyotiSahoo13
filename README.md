@@ -37,7 +37,7 @@ An application for browsing and searching news, extracting articles, and generat
 
 ## Experience
 
-**ML Engineer — AiREX Lab** · Present <br>
+**ML Engineer — AiREX Lab** · July 2024 – Present <br>
 Department of Computational and Data Sciences (CDS), Indian Institute of Science (IISc), Bengaluru
 
 Research and systems engineering across representation learning, multimodal ML, LLMs and agents, and efficient deep learning.
@@ -51,11 +51,11 @@ National Institute of Technology (NIT) Rourkela · November 2020 – May 2024
 
 | Work area | Tools and frameworks |
 | --- | --- |
-| Languages | Python, C, C++, MATLAB, SQL |
-| ML frameworks | PyTorch, JAX, TensorFlow, scikit-learn |
-| LLMs & agents | Hugging Face Transformers, agent workflows, evaluation pipelines |
-| Data & experiments | NumPy, pandas, ClearML, MLflow, DVC |
-| Systems & interfaces | Docker, Git, GitHub Actions, FastAPI, Flask, Streamlit |
+| Languages | Python, C++ |
+| ML frameworks & training | JAX/Flax, PyTorch, MaxText, Hugging Face Transformers, scikit-learn |
+| Foundation models & agents | LLM pretraining, BF16 inference, LoRA, RAG, agent workflows |
+| Multimodal perception | LiDAR-camera fusion, YOLO, CenterPoint |
+| Experiments & deployment | ClearML, DVC, Docker, Git, AWS EC2, FastAPI |
 
 ## Let’s connect
 
