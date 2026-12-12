@@ -5,7 +5,7 @@
 
 My research centers on **reliable multimodal foundation models** that reason cleanly under heterogeneous and conflicting evidence. I work on multimodal representation learning, LLMs and agents, and efficient ML systems.
 
-[Google Scholar](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en) · [Personal Website](https://debajyotisahoo13.github.io/DebajyotiSahoo13/) · [Email](mailto:sahoodebajyoti1324@gmail.com)
+[Google Scholar](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en) · [Personal Website](https://debajyotisahoo13.github.io/) · [Email](mailto:sahoodebajyoti1324@gmail.com)
 
 ## Research & engineering
 
