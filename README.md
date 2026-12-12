@@ -1,44 +1,87 @@
-[# Hi, This is Deb..![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) 
+<div align="center">
 
+# Debajyoti Sahoo
 
-I'm a ML Engineer
-----------------
+**ML Research Engineer** · ML Engineer, AiREX Lab, **IISc Bengaluru**  
+*Multimodal Foundation Models · LLMs & Agents · Efficient ML Systems*
 
-A data professional from India 🇮🇳 with hands-on experience in:
-- **ML Development & MLOps** – Orchestrating end-to-end pipelines and scalable deployments for production-grade machine learning systems.
-- **Large-Scale Data Processing** – Optimizing performance and efficiency for high-volume datasets to enable data-driven decision-making.
-- **Computer Vision** – Developing point cloud-based object detection models for 3D spatial analysis and real-world applications.
-- **NLP & LLMs** – Fine-tuned BERT models using LoRA for signal intelligence, integrating multi-sensor data fusion.
+<p>
+  <a href="https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en">
+    <img src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" />
+  </a>
+  <a href="https://orcid.org/0009-0005-2395-4936">
+    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID" />
+  </a>
+  <a href="https://dblp.org/pid/431/3419.html">
+    <img src="https://img.shields.io/badge/DBLP-004F9F?style=flat-square&logo=dblp&logoColor=white" alt="DBLP" />
+  </a>
+  <a href="https://huggingface.co/DebSahoo13">
+    <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  </a>
+  <a href="https://www.linkedin.com/in/debajyoti-sahoo13">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:sahoodebajyoti1324@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-I enjoy designing robust AI/ML workflows that turn raw data into actionable insights. Currently, I'm expanding my expertise in **LLM-powered applications** and **enterprise-level pipeline automation** to push the boundaries of what's possible with AI.
+<p>
+  <a href="#about">About</a> ·
+  <a href="#research--engineering-focus">Focus</a> ·
+  <a href="#publications">Publications</a> ·
+  <a href="#experience--education">Background</a> ·
+  <a href="#technical-stack">Stack</a> ·
+  <a href="#contact">Contact</a>
+</p>
 
-## Tech Stacks
----
-```
-Computational : Python | C | C++ | Matlab
-ML Frameworks : TensorFlow | Keras | Scikit-learn | Jax 
-Version Control : Git | GitHub
-MLOps : MLflow | ClearML | Docker | GitHub Actions | DVC 
-Web Development : HTML5 | CSS3 | JavaScript | Streamlit | FastAPI | Flask
-Databases : MySQL
-Data Visualization : Power BI | Microsoft Excel
-Big Data & cloud: PySpark | AWS
-```
-## Education
----
+</div>
 
-📚 **National Institute of Technology Rourkela, Rourkela, Odisha**  
-*Bachelor of Technology in Electronics and Instrumentation Engineering*  
-**Nov 2020 – May 2024**  
+## About
 
----
+I'm **Deb**, an **ML Research Engineer** at the **AiREX Lab, Department of Computational and Data Sciences (CDS), Indian Institute of Science (IISc), Bengaluru**. My research centers on **reliable multimodal foundation models** that reason cleanly under heterogeneous and conflicting evidence.
 
-## Socials
-                  
-<p align="left"> <a href="https://www.linkedin.com/in/debajyoti-sahoo13" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+## Research & Engineering Focus
 
----
+* **Reliable Multimodal Foundation Models:** Building multimodal models that stay calibrated and grounded when integrating heterogeneous, noisy, and conflicting evidence.
+* **LLMs & Agentic AI Systems:** Designing LLM-powered agents, tool-use workflows, and evaluation systems for multi-step reasoning tasks.
+* **Representation Learning & Efficient ML Systems:** Learning structured representations across complex multi-source data and optimizing deep models for reliable deployment on constrained hardware.
+
+## Publications
+
+> Full list on [Google Scholar](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0005-2395-4936) · [DBLP](https://dblp.org/pid/431/3419.html)
+
+1. **Resolving Emitter Ambiguity in Radar Pulse Deinterleaving Using Learned Representations**  
+   **Debajyoti Sahoo**, Vishesh Yadav, Sashikumaar Ganesan  
+   *2026 IEEE 1st International Conference on Instrumentation (INSTCon)*, NIT Rourkela, July 2026  
+   [![IEEE DOI](https://img.shields.io/badge/Paper-IEEE_DOI-00629B?style=flat-square)](https://doi.org/10.1109/instcon69741.2026.11691916)
+
+2. **Layer-Wise Relevance Propagation (LRP)-Guided Clustering-Based Compression Framework for Deploying Deep Neural Network Models on Memory-Constrained Devices**  
+   **Debajyoti Sahoo**, Nithyashree Ravi, Divij Ghose, Sashikumaar Ganesan  
+   *2025 IEEE 32nd International Conference on High Performance Computing, Data, and Analytics (HiPC)*, Hyderabad, Dec 2025  
+   [![IEEE CSDL](https://img.shields.io/badge/Paper-IEEE_HiPC_2025-00629B?style=flat-square)](https://store.computer.org/csdl/proceedings-article/hipc/2025/666400a087/2f0ChJ3PwpW)
+
+## Experience & Education
+
+* **Project Associate (ML Research Engineer)** — *AiREX Lab, Indian Institute of Science (IISc), Bengaluru*  
+  Research and systems engineering across multimodal representation learning, LLMs, agentic workflows, and efficient deep learning.
+* **B.Tech in Electronics and Instrumentation Engineering** — *National Institute of Technology (NIT) Rourkela*  
+  *Nov 2020 – May 2024*
+
+## Technical Stack
+
+| Area | Tools & Frameworks |
+| :--- | :--- |
+| **Languages** | Python, C, C++, MATLAB, SQL |
+| **ML / Deep Learning** | PyTorch, JAX, TensorFlow, Scikit-learn |
+| **LLMs & Agents** | Hugging Face Transformers, Agentic Workflows, Evaluation Pipelines |
+| **MLOps & Systems** | ClearML, MLflow, DVC, Docker, GitHub Actions, AWS, PySpark, Git |
+| **Serving & APIs** | FastAPI, Flask, Streamlit, MySQL |
 
 ## Contact
-✉️  You can contact me at [sahoodebajyoti1324@gmail.com](mailto:sahoodebajyoti1324@gmail.com)
-](https://share.gemini.google/8k93L5wOR9NR)
+
+Open to research collaborations and discussions on **multimodal foundation models, agentic AI, and efficient ML systems**.
+
+* **Email:** [sahoodebajyoti1324@gmail.com](mailto:sahoodebajyoti1324@gmail.com)
+* **LinkedIn:** [linkedin.com/in/debajyoti-sahoo13](https://www.linkedin.com/in/debajyoti-sahoo13)
+* **Google Scholar:** [scholar.google.com/citations?user=jV4nRcoAAAAJ](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en)
