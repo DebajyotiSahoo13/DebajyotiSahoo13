@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://debajyotisahoo13.github.io/DebajyotiSahoo13/sitemap.xml
