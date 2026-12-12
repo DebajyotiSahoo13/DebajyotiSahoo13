@@ -27,12 +27,13 @@ IEEE HiPC, 2025 · pp. 87–95 <br>
 
 [Full publication list on Google Scholar →](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en)
 
-## Selected projects
+## Projects
 
-| Project | What it explores |
-| --- | --- |
-| [LRP-guided model compression](https://github.com/DebajyotiSahoo13/Model_Compression) | A PyTorch pipeline for relevance analysis, clustering, representative extraction, and model reconstruction. Research repository; [upstream](https://github.com/airex-lab/Model_Compression). |
-| [NewsIQ / InNews](https://github.com/DebajyotiSahoo13/NewsIQ) | A Streamlit application for browsing and searching news feeds, extracting articles, and generating summaries with newspaper3k. |
+**LRP-guided model compression** <br>
+Relevance analysis and clustering to compress neural networks for deployment on memory-constrained devices.
+
+**NewsIQ / InNews** <br>
+An application for browsing and searching news, extracting articles, and generating concise summaries.
 
 ## Experience
 
@@ -46,9 +47,15 @@ Research and systems engineering across representation learning, multimodal ML, 
 **B.Tech in Electronics and Instrumentation Engineering** <br>
 National Institute of Technology (NIT) Rourkela · November 2020 – May 2024
 
-## Tools
+## Technology stack
 
-**Python · PyTorch · TensorFlow · scikit-learn · NumPy · pandas · Streamlit · Git**
+| Work area | Tools and frameworks |
+| --- | --- |
+| Languages | Python, C, C++, MATLAB, SQL |
+| ML frameworks | PyTorch, JAX, TensorFlow, scikit-learn |
+| LLMs & agents | Hugging Face Transformers, agent workflows, evaluation pipelines |
+| Data & experiments | NumPy, pandas, ClearML, MLflow, DVC |
+| Systems & interfaces | Docker, Git, GitHub Actions, FastAPI, Flask, Streamlit |
 
 ## Let’s connect
 

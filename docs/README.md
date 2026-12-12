@@ -16,7 +16,7 @@ From this folder, run python3 -m http.server 8000 and open http://localhost:8000
 
 ## Maintain
 
-Keep the introduction, research, role titles, citations, and selected projects aligned with the root README.md. Institutional affiliation belongs within Experience. Google Scholar is the sole scholarly profile directory. The profile photo is a copy of the public GitHub avatar fetched on 12 December 2026; replace assets/profile.png or assets/profile.jpg when changing the avatar, and adjust references if the extension changes.
+Keep the introduction, research, role titles, citations, and project descriptions aligned with the root README.md. Institutional affiliation belongs within Experience. Google Scholar is the sole scholarly profile directory. The profile photo is a copy of the public GitHub avatar fetched on 12 December 2026; replace assets/profile.png or assets/profile.jpg when changing the avatar, and adjust references if the extension changes.
 
 The downloadable publications.bib must match the inline citations. Metadata was checked against IEEE-deposited Crossref records:
 
