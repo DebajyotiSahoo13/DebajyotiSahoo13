@@ -5,15 +5,17 @@
 
 My research centers on **reliable multimodal foundation models** that reason cleanly under heterogeneous and conflicting evidence. I work on multimodal representation learning, LLMs and agents, and efficient ML systems.
 
-[Google Scholar](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en) · [Personal Website](https://debajyotisahoo13.github.io/) · [Email](mailto:sahoodebajyoti1324@gmail.com)
+[Google Scholar](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en) · [Personal Website](https://debajyotisahoo13.github.io/) · [Résumé](https://debajyotisahoo13.github.io/assets/Debajyoti_Sahoo_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/debajyoti-sahoo13/)
 
 ## Research & engineering
 
-- **Reliable multimodal foundation models:** Grounded reasoning across heterogeneous, noisy, and conflicting sources of evidence.
-- **LLMs, agents & evaluation:** Tool use, multi-step reasoning, and evaluation of model and agent behavior.
-- **Representation learning & efficient models:** Metric learning, interpretability, and relevance-guided compression for constrained deployment.
+- **Reliable multimodal foundation models:** Representation and alignment across heterogeneous evidence, adaptation to missing or shifted inputs, uncertainty, and active information acquisition.
+- **LLMs, agents & evaluation:** Model training and inference, grounded answers, tool use, and evaluation of model behavior.
+- **Representation learning & efficient models:** Metric learning, interpretability, and relevance-guided model compression.
 
-## Selected publications
+My research direction is **Reliable Multimodal Foundation Models under Heterogeneous and Conflicting Evidence**. The planned arc connects representation and alignment → adaptation → trust and evaluation → querying for additional evidence.
+
+## Publications
 
 **Resolving Emitter Ambiguity in Radar Pulse Deinterleaving Using Learned Representations** <br>
 **Debajyoti Sahoo**, Vishesh Yadav, Serwesh KSY, Sashikumaar Ganesan <br>
@@ -22,30 +24,39 @@ IEEE INSTCon, 2026 · pp. 1–7 <br>
 
 **Layer-Wise Relevance Propagation (LRP)-Guided Clustering-Based Compression Framework for Deploying Deep Neural Network Models on Memory-Constrained Devices** <br>
 **Debajyoti Sahoo**, Nithyashree Ravi, Divij Ghose, Sashikumaar Ganesan <br>
-IEEE HiPC, 2025 · pp. 87–95 <br>
+IEEE HiPC, 2025 · pp. 87–95 · Equal contribution with Nithyashree Ravi <br>
 [Paper / DOI](https://doi.org/10.1109/HiPC66333.2025.00018)
 
-[Full publication list on Google Scholar →](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en)
+[Abstracts, illustrations, and copyable BibTeX →](https://debajyotisahoo13.github.io/research.html)
 
 ## Projects
 
-**LRP-guided model compression** <br>
-Relevance analysis and clustering to compress neural networks for deployment on memory-constrained devices.
+- **CAESAR:** Learned radar representations for pulse deinterleaving. The INSTCon study reports ARI up to **0.98** across scenarios and approximately **0.80** on an unseen synthetic scenario. CAESAR-10B is a proposed multimodal research direction.
+- **SciREX:** Contributed unsupervised-learning modules, including **K-means and HDBSCAN** clustering.
+- **Multi-sensor fusion:** Developed a LiDAR/camera pipeline combining **40 camera feeds**, YOLO detections, and CenterPoint-based 3D tracking.
+- **8B training workflows:** Built and ran **JAX/MaxText** pretraining workflows and BF16 inference experiments.
+- **LRP-guided compression:** Co-developed relevance-guided clustering and parameter sharing. The MNIST FCNN evaluation reports **4× compression**, with **98.40%** accuracy versus a **98.81%** dense baseline.
 
-**NewsIQ / InNews** <br>
-An application for browsing and searching news, extracting articles, and generating concise summaries.
+**Applications:** NewsIQ / InNews is an application for browsing and searching news, extracting articles, and generating concise English summaries. PDF Chat Agent supports PDF ingestion, semantic retrieval, and grounded answers.
+
+[Project descriptions and case studies →](https://debajyotisahoo13.github.io/projects.html)
 
 ## Experience
 
-**ML Engineer — AiREX Lab** · July 2024 – Present <br>
-Department of Computational and Data Sciences (CDS), Indian Institute of Science (IISc), Bengaluru
+**3 years of experience in ML research and engineering.**
 
-Research and systems engineering across representation learning, multimodal ML, LLMs and agents, and efficient deep learning.
+**ML Engineer — AiREX Lab** · July 2024–Present <br>
+Department of Computational and Data Sciences (CDS) <br>
+Indian Institute of Science (IISc), Bengaluru
+
+Representation learning, multimodal perception, scientific ML, model training, and efficient deployment.
+
+**Teaching Assistant, IISc:** DS 246: Generative and Agentic AI in Practice (Aug–Dec 2025); AI and Machine Learning, Centre for Continuing Education (Aug–Dec 2024).
 
 ## Education
 
 **B.Tech in Electronics and Instrumentation Engineering** <br>
-National Institute of Technology (NIT) Rourkela · November 2020 – May 2024
+National Institute of Technology (NIT) Rourkela · November 2020–May 2024
 
 ## Technology stack
 
@@ -59,6 +70,4 @@ National Institute of Technology (NIT) Rourkela · November 2020 – May 2024
 
 ## Let’s connect
 
-Open to research collaborations and discussions on reliable multimodal models, agents, and efficient ML.
-
-[sahoodebajyoti1324@gmail.com](mailto:sahoodebajyoti1324@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en)
+[Work email](mailto:debajyotis@iisc.ac.in) · [Personal email](mailto:sahoodebajyoti1324@gmail.com) · [LinkedIn](https://www.linkedin.com/in/debajyoti-sahoo13/) · [Writing on Medium](https://medium.com/@sahoodeb)
