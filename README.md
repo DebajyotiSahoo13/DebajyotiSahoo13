@@ -17,24 +17,23 @@ My research direction is **Reliable Multimodal Foundation Models under Heterogen
 
 ## Publications
 
-**Resolving Emitter Ambiguity in Radar Pulse Deinterleaving Using Learned Representations** <br>
+**Resolving Emitter Ambiguity in Radar Pulse Deinterleaving Using Learned Representations** · IEEE INSTCon 2026 <br>
 [DOI](https://doi.org/10.1109/INSTCon69741.2026.11691916)
 
-**Layer-Wise Relevance Propagation (LRP)-Guided Clustering-Based Compression Framework for Deploying Deep Neural Network Models on Memory-Constrained Devices** <br>
+**Layer-Wise Relevance Propagation (LRP)-Guided Clustering-Based Compression Framework for Deploying Deep Neural Network Models on Memory-Constrained Devices** · IEEE HiPC 2025 <br>
 [DOI](https://doi.org/10.1109/HiPC66333.2025.00018)
 
 [Abstracts, illustrations, and copyable BibTeX →](https://debajyotisahoo13.github.io/research.html)
 
 ## Projects
 
-- **CAESAR:** Learned radar representations for pulse deinterleaving. The INSTCon study reports ARI up to **0.98** across scenarios and approximately **0.80** on an unseen synthetic scenario. CAESAR-10B is a proposed multimodal research direction.
-- **CAESAR — accelerated computing:** GPU-accelerated unsupervised learning and parallel clustering using RAPIDS cuML/CuPy, PyTorch CUDA, Intel oneAPI/SYCL, and scikit-learn/joblib.
-- **SciREX:** Contributed GPU-accelerated unsupervised-learning components and parallel-clustering workflows.
+- **CAESAR (July 2024–Present):** Learned radar representations for pulse deinterleaving. The INSTCon study reports ARI up to **0.98** across scenarios and approximately **0.80** on an unseen synthetic scenario. Accelerated computing: GPU-accelerated unsupervised learning and parallel clustering using RAPIDS cuML/CuPy, PyTorch CUDA, Intel oneAPI/SYCL, and scikit-learn/joblib.
+- **SciREX (2024):** Contributed GPU-accelerated unsupervised-learning components and parallel-clustering workflows.
 - **Multi-sensor fusion:** Developed a LiDAR/camera pipeline combining **40 camera feeds**, YOLO detections, and CenterPoint-based 3D tracking.
-- **8B training workflows:** Built and ran **JAX/MaxText** pretraining workflows and BF16 inference experiments.
-- **LRP-guided compression:** Co-developed relevance-guided clustering and parameter sharing. The MNIST FCNN evaluation reports **4× compression**, with **98.40%** accuracy versus a **98.81%** dense baseline.
+- **8B training workflows:** Built and ran **JAX/MaxText** training workflows on an existing 8B model and BF16 inference experiments.
+- **LRP-guided compression:** First author of the HiPC study reporting compression up to **16×** through relevance-guided clustering and parameter sharing. The MNIST FCNN evaluation reports **4× compression**, with **98.40%** accuracy versus a **98.81%** dense baseline.
 
-**Applications:** NewsIQ / InNews is an application for browsing and searching news, extracting articles, and generating concise English summaries. PDF Chat Agent supports PDF ingestion, semantic retrieval, and grounded answers.
+**Applications:** NewsIQ (originally InNews), a NIT Rourkela hackathon winner in 2023, is an application for browsing and searching news, extracting articles, and generating concise English summaries. PDF Chat Agent supports PDF ingestion, semantic retrieval, and grounded answers.
 
 [Project descriptions and case studies →](https://debajyotisahoo13.github.io/projects.html)
 
