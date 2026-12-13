@@ -28,7 +28,7 @@ My research direction is **Reliable Multimodal Foundation Models under Heterogen
 ## Projects
 
 - **CAESAR (July 2024–Present):** Learned radar representations for pulse deinterleaving. The INSTCon study reports ARI up to **0.98** across scenarios and approximately **0.80** on an unseen synthetic scenario. Accelerated computing: GPU-accelerated unsupervised learning and parallel clustering using RAPIDS cuML/CuPy, PyTorch CUDA, Intel oneAPI/SYCL, and scikit-learn/joblib.
-- **SciREX (2024):** Contributed GPU-accelerated unsupervised-learning components and parallel-clustering workflows.
+- **[SciREX](https://scirex.org/#capabilities) (2024):** Contributed GPU-accelerated unsupervised-learning components and parallel-clustering workflows.
 - **Multi-sensor fusion:** Developed a LiDAR/camera pipeline combining **40 camera feeds**, YOLO detections, and CenterPoint-based 3D tracking.
 - **8B training workflows:** Built and ran **JAX/MaxText** training workflows on an existing 8B model and BF16 inference experiments.
 - **LRP-guided compression:** First author of the HiPC study reporting compression up to **16×** through relevance-guided clustering and parameter sharing. The MNIST FCNN evaluation reports **4× compression**, with **98.40%** accuracy versus a **98.81%** dense baseline.
