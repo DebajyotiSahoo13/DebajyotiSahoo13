@@ -18,21 +18,18 @@ My research direction is **Reliable Multimodal Foundation Models under Heterogen
 ## Publications
 
 **Resolving Emitter Ambiguity in Radar Pulse Deinterleaving Using Learned Representations** <br>
-**Debajyoti Sahoo**, Vishesh Yadav, Serwesh KSY, Sashikumaar Ganesan <br>
-IEEE INSTCon, 2026 · pp. 1–7 <br>
-[Paper / DOI](https://doi.org/10.1109/INSTCon69741.2026.11691916)
+[DOI](https://doi.org/10.1109/INSTCon69741.2026.11691916)
 
 **Layer-Wise Relevance Propagation (LRP)-Guided Clustering-Based Compression Framework for Deploying Deep Neural Network Models on Memory-Constrained Devices** <br>
-**Debajyoti Sahoo**, Nithyashree Ravi, Divij Ghose, Sashikumaar Ganesan <br>
-IEEE HiPC, 2025 · pp. 87–95 · Equal contribution with Nithyashree Ravi <br>
-[Paper / DOI](https://doi.org/10.1109/HiPC66333.2025.00018)
+[DOI](https://doi.org/10.1109/HiPC66333.2025.00018)
 
 [Abstracts, illustrations, and copyable BibTeX →](https://debajyotisahoo13.github.io/research.html)
 
 ## Projects
 
 - **CAESAR:** Learned radar representations for pulse deinterleaving. The INSTCon study reports ARI up to **0.98** across scenarios and approximately **0.80** on an unseen synthetic scenario. CAESAR-10B is a proposed multimodal research direction.
-- **SciREX:** Contributed unsupervised-learning modules, including **K-means and HDBSCAN** clustering.
+- **CAESAR — accelerated computing:** GPU-accelerated unsupervised learning and parallel clustering using RAPIDS cuML/CuPy, PyTorch CUDA, Intel oneAPI/SYCL, and scikit-learn/joblib.
+- **SciREX:** Contributed GPU-accelerated unsupervised-learning components and parallel-clustering workflows.
 - **Multi-sensor fusion:** Developed a LiDAR/camera pipeline combining **40 camera feeds**, YOLO detections, and CenterPoint-based 3D tracking.
 - **8B training workflows:** Built and ran **JAX/MaxText** pretraining workflows and BF16 inference experiments.
 - **LRP-guided compression:** Co-developed relevance-guided clustering and parameter sharing. The MNIST FCNN evaluation reports **4× compression**, with **98.40%** accuracy versus a **98.81%** dense baseline.
@@ -65,6 +62,7 @@ National Institute of Technology (NIT) Rourkela · November 2020–May 2024
 | Languages | Python, C++ |
 | ML frameworks & training | JAX/Flax, PyTorch, MaxText, Hugging Face Transformers, scikit-learn |
 | Foundation models & agents | LLM pretraining, BF16 inference, LoRA, RAG, agent workflows |
+| Accelerated computing | RAPIDS cuML, CuPy, PyTorch CUDA, Intel oneAPI/SYCL, joblib |
 | Multimodal perception | LiDAR-camera fusion, YOLO, CenterPoint |
 | Experiments & deployment | ClearML, DVC, Docker, Git, AWS EC2, FastAPI |
 
