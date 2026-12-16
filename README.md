@@ -35,7 +35,7 @@ My research direction is **Reliable Multimodal Foundation Models under Heterogen
 
 **Applications:** NewsIQ (originally InNews), a NIT Rourkela hackathon winner in 2023, is an application for browsing and searching news, extracting articles, and generating concise English summaries. PDF Chat Agent supports PDF ingestion, semantic retrieval, and grounded answers.
 
-[Project descriptions and case studies →](https://debajyotisahoo13.github.io/projects.html)
+[Project descriptions and case studies →](https://debajyotisahoo13.github.io/cv.html#projects)
 
 ## Experience
 
@@ -67,4 +67,4 @@ National Institute of Technology (NIT) Rourkela · November 2020–May 2024
 
 ## Let’s connect
 
-[Work email](mailto:debajyotis@iisc.ac.in) · [Personal email](mailto:sahoodebajyoti1324@gmail.com) · [LinkedIn](https://www.linkedin.com/in/debajyoti-sahoo13/) · [Writing on Medium](https://medium.com/@sahoodeb)
+[Work email](mailto:debajyotis@iisc.ac.in) · [Personal email](mailto:sahoodebajyoti1324@gmail.com) · [LinkedIn](https://www.linkedin.com/in/debajyoti-sahoo13/) · [Blog](https://debajyotisahoo13.github.io/blog.html)
