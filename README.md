@@ -5,7 +5,7 @@
 
 My research centers on **reliable multimodal foundation models** that reason cleanly under heterogeneous and conflicting evidence. I work on multimodal representation learning, LLMs and agents, and efficient ML systems.
 
-[Google Scholar](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en) · [Personal Website](https://debajyotisahoo13.github.io/) · [Résumé](https://debajyotisahoo13.github.io/assets/Debajyoti_Sahoo_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/debajyoti-sahoo13/)
+[Google Scholar](https://scholar.google.com/citations?user=jV4nRcoAAAAJ&hl=en) · [Personal Website](https://debajyotisahoo.in/) · [Résumé](https://debajyotisahoo.in/assets/Debajyoti_Sahoo_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/debajyoti-sahoo13/)
 
 ## Research & engineering
 
@@ -23,7 +23,7 @@ My research direction is **Reliable Multimodal Foundation Models under Heterogen
 **Layer-Wise Relevance Propagation (LRP)-Guided Clustering-Based Compression Framework for Deploying Deep Neural Network Models on Memory-Constrained Devices** · IEEE HiPC 2025 <br>
 [DOI](https://doi.org/10.1109/HiPC66333.2025.00018)
 
-[Abstracts, illustrations, and copyable BibTeX →](https://debajyotisahoo13.github.io/research.html)
+[Abstracts, illustrations, and copyable BibTeX →](https://debajyotisahoo.in/research.html)
 
 ## Projects
 
@@ -35,7 +35,7 @@ My research direction is **Reliable Multimodal Foundation Models under Heterogen
 
 **Applications:** NewsIQ (originally InNews), a NIT Rourkela hackathon winner in 2023, is an application for browsing and searching news, extracting articles, and generating concise English summaries. PDF Chat Agent supports PDF ingestion, semantic retrieval, and grounded answers.
 
-[Project descriptions and case studies →](https://debajyotisahoo13.github.io/cv.html#projects)
+[Project descriptions and case studies →](https://debajyotisahoo.in/cv.html#projects)
 
 ## Experience
 
@@ -67,4 +67,4 @@ National Institute of Technology (NIT) Rourkela · November 2020–May 2024
 
 ## Let’s connect
 
-[Work email](mailto:debajyotis@iisc.ac.in) · [Personal email](mailto:sahoodebajyoti1324@gmail.com) · [LinkedIn](https://www.linkedin.com/in/debajyoti-sahoo13/) · [Blog](https://debajyotisahoo13.github.io/blog.html)
+[Work email](mailto:debajyotis@iisc.ac.in) · [Personal email](mailto:sahoodebajyoti1324@gmail.com) · [LinkedIn](https://www.linkedin.com/in/debajyoti-sahoo13/) · [Blog](https://debajyotisahoo.in/blog.html)
